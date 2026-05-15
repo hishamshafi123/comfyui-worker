@@ -1,0 +1,9 @@
+SECRETS.md
+.env
+*.pyc
+__pycache__/
+endpoint_id.txt
+test_input.png
+first_output.mp4
+*.mp4
+.mcp.json
